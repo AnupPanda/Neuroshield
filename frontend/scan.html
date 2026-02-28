@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neuro Shield - File Scan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neuro Shield - Scan image files and mask persons, knives, and guns.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container fade-in">
+    <h1>Neuro Shield</h1>
+    <p class="subtitle">AI Vision Masking Scanner</p>
+
+    <div class="analyzer-section">
+
+        <!-- Hidden File Input -->
+        <input type="file" id="scanFile" accept="image/*" style="display:none;">
+
+        <div class="btn-group">
+            <button onclick="openFilePicker()">📎 Select Image</button>
+            <button onclick="scanSelectedFile()">🛡 Scan & Mask</button>
+            <button onclick="clearScan()">Clear</button>
+        </div>
+
+        <p id="fileName" style="margin-top:12px;"></p>
+
+        <!-- Result Box -->
+        <div class="result" id="scanResultBox" style="display:none;">
+            <h3>Scan Result</h3>
+            <p><b>Status:</b> <span id="scanStatus"></span></p>
+            <p><b>Masked Objects:</b> <span id="scanObjects"></span></p>
+
+            <!-- Masked Image Preview -->
+            <img id="maskedPreview" style="margin-top:15px; max-width:100%; border-radius:12px;" />
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="goBack()">Back</button>
+</div>
+
+<script src="scan.js"></script>
+
+<script>
+function goBack() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

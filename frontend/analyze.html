@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neuro Shield - Analyze</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neuro Shield - Real-Time Risk Intelligence and Cybersecurity AI Chatbot.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container fade-in">
+    <h1>Neuro Shield</h1>
+    <p class="subtitle">Real-Time Risk Intelligence</p>
+
+    <!-- Analyzer Section -->
+    <div class="analyzer-section">
+        <textarea id="userText" placeholder="Enter message to analyze..."></textarea>
+
+        <div class="btn-group">
+            <button onclick="analyzeText()">Analyze</button>
+            <button onclick="saveToHistory()">🔐 Save</button>
+            <button onclick="clearText()">Clear</button>
+        </div>
+
+        <div class="result" id="resultBox" style="display:none;">
+            <h3>Analysis Result</h3>
+            <p><b>Status:</b> <span id="status"></span></p>
+            <p><b>Risk Level:</b> <span id="risk"></span></p>
+            <p><b>Action:</b> <span id="action"></span></p>
+            <p><b>Confidence:</b> <span id="confidence"></span></p>
+            <p><b>Privacy Hash:</b> <span id="hash"></span></p>
+        </div>
+    </div>
+
+    <!-- 🔐 HISTORY SECTION -->
+    <div class="analyzer-section" style="margin-top:25px;">
+        <h3 style="color:#00ffff;">Encrypted History</h3>
+
+        <div class="btn-group">
+            <button onclick="loadHistory()">📜 Load History</button>
+        </div>
+
+        <div id="historyBox" class="result" style="display:none; max-height:200px; overflow-y:auto;">
+        </div>
+    </div>
+
+    <!-- Chatbot Section -->
+    <div class="chatbot-section" id="chatbot">
+        <h3 class="chat-title">Neuro Shield Chatbot</h3>
+
+        <div class="chat-box" id="chatBox">
+            <div class="bot-msg">
+                🤖 Hello! I'm <b>Neuro Shield</b>.<br>
+                Ask me about cyber safety, scams, fraud, threats, phishing, or digital risks.
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Ask Neuro Shield..." />
+            <button onclick="sendChat()">Send</button>
+        </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">Back</button>
+</div>
+
+<script src="app.js"></script>
+
+<script>
+function goBack() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

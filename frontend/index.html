@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neuro Shield | Smart Defence Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Neuro Shield - AI-powered cybersecurity platform detecting scams, phishing, fraud and digital risks.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="landing-body">
+
+<div class="landing-container">
+
+    <!-- Title -->
+    <h1 class="glow-title">Neuro Shield</h1>
+    <p class="tagline">Intelligent Cyber Defence System</p>
+
+    <!-- Shield -->
+    <div class="shield-animation">
+        <img src="asset/logo.png.png" alt="Neuro Shield Logo" class="center-logo">
+    </div>
+
+    <!-- Description -->
+    <p class="intro-text">
+        Neuro Shield is an AI-powered security platform that detects harmful messages,
+        scams, phishing attempts, fraud, and risky digital interactions —
+        while protecting user privacy.
+    </p>
+
+    <!-- Buttons -->
+    <div class="button-group">
+        <button class="launch-btn" onclick="goToAnalyze()">🚀 Launch Neuro Shield</button>
+
+        <!-- NEW BUTTON (Scan Feature) -->
+        <button class="launch-btn" onclick="goToScan()">📄 Scan PDF / Image</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+<script>
+function goToAnalyze() {
+    window.location.href = "analyze.html";
+}
+
+function goToScan() {
+    window.location.href = "scan.html";
+}
+</script>
+
+</body>
+</html>
